@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rhys Anokhi | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-glow"></div>
+  <header class="topbar">
+    <div class="brand">Rhys Anokhi</div>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Me ✨</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Hello! I’m</p>
+        <h1>Rhys Anokhi</h1>
+        <p class="hero-description">A creative student from Kochi, Kerala who loves crafting, reading, crocheting, cycling, swimming, badminton, painting, horse riding, and traveling.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-secondary">See My Projects</a>
+          <a href="#contact" class="btn btn-primary">Send a Message</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="profile-card">
+          <div class="profile-badge">11 yrs</div>
+          <h2>Dreamer & Maker</h2>
+          <p>Blue, silver, and black palette with a sparkle of fun.</p>
+          <div class="profile-tags">
+            <span>Fox 🦊</span>
+            <span>Deer 🦌</span>
+            <span>Traveler 🌍</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="content-section">
+      <div class="section-header">
+        <span>About</span>
+        <h2>Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Basics</h3>
+          <p><strong>Name:</strong> Rhys Anokhi</p>
+          <p><strong>Age:</strong> 11</p>
+          <p><strong>Location:</strong> Kochi, Kerala</p>
+          <p><strong>Email:</strong> rhysanokhi@gmail.com</p>
+        </div>
+        <div class="about-card accent-card">
+          <h3>Favorites</h3>
+          <p><strong>Colors:</strong> Black, Blue, Silver</p>
+          <p><strong>Animals:</strong> Fox & Deer</p>
+          <p><strong>Hobbies:</strong></p>
+          <p>Crafting, Reading, Crocheting, Cycling, Swimming, Badminton, Painting, Horse Riding, Traveling</p>
+        </div>
+        <div class="about-card">
+          <h3>Travel Story</h3>
+          <p>I have visited several magical places and enjoy collecting memories from every journey.</p>
+          <ul>
+            <li>UAE</li>
+            <li>Malaysia</li>
+            <li>Oman</li>
+            <li>India</li>
+            <li>China</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="content-section dark-section">
+      <div class="section-header">
+        <span>Skills</span>
+        <h2>What I Enjoy Doing</h2>
+      </div>
+      <div class="skills-wrap">
+        <div class="skill-pill">Crafting</div>
+        <div class="skill-pill">Reading</div>
+        <div class="skill-pill">Crocheting</div>
+        <div class="skill-pill">Cycling</div>
+        <div class="skill-pill">Swimming</div>
+        <div class="skill-pill">Badminton</div>
+        <div class="skill-pill">Painting</div>
+        <div class="skill-pill">Horse Riding</div>
+        <div class="skill-pill">Travel Writing</div>
+      </div>
+    </section>
+
+    <section id="projects" class="content-section">
+      <div class="section-header">
+        <span>Projects</span>
+        <h2>Creative Highlights</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Story Craft</h3>
+          <p>A little collection of poems and drawings inspired by nature and animals.</p>
+        </article>
+        <article class="project-card">
+          <h3>Travel Journal</h3>
+          <p>My memory book filled with adventures from UAE, Malaysia, Oman, India, and China.</p>
+        </article>
+        <article class="project-card">
+          <h3>DIY Creations</h3>
+          <p>Handmade crafts with glitter, fabric, and beautiful color themes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="content-section contact-section">
+      <div class="section-header">
+        <span>Contact</span>
+        <h2>Message Me</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3>Reach out anytime</h3>
+          <p class="contact-tag">Hello! I'm Rhys, a young creative from Kochi.</p>
+          <div class="contact-detail"><strong>Name:</strong> Rhys Anokhi</div>
+          <div class="contact-detail"><strong>Location:</strong> Kochi, Kerala</div>
+          <div class="contact-detail"><strong>Email:</strong> rhysanokhi@gmail.com</div>
+          <div class="contact-chips">
+            <span>Blue</span>
+            <span>Silver</span>
+            <span>Black</span>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+          <label>
+            Your Name
+            <input type="text" id="senderName" placeholder="Type your full name" required />
+          </label>
+          <label>
+            Your Gmail
+            <input type="email" id="senderEmail" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Your Message
+            <textarea id="senderMessage" rows="5" placeholder="Write me a sweet message..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-full">Send Message 💌</button>
+          <p class="form-note">When you send a message, a confetti celebration appears! 🎉</p>
+        </form>
+      </div>
+      <div id="confettiArea" class="confetti-area"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made with imagination, blue sparkles, and a love for fun.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
